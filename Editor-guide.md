@@ -2,7 +2,7 @@
 
 Thank you for helping to maintain the Underwater Hockey Tourist. This site helps people connect with clubs around the world and depends on everyone in the community contributing.
 
-To sign in to PuckU first make a free GitHub account. Then look for the little "Sign in" link at the bottom of the menu/left panel. Once you are signed in you'll start seeing the pencil edit icon (✎) around the site and links to add a place, club or pool on each place page.
+To sign in to PuckU first make a free GitHub account. Then look for the little "Sign in" link at the bottom of the menu/left panel. Once you are signed in, contact Tom or create an issue in this repo to get editor permission. You'll then start seeing the pencil edit icon (✎) around the site and links to add a place, club or pool on each place page.
 
 # Site structure
 
