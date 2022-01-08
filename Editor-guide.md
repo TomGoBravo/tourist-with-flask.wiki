@@ -2,15 +2,17 @@
 
 Thank you for helping to maintain the Underwater Hockey Tourist. This site helps people connect with clubs around the world and depends on everyone in the community contributing.
 
-To sign in to PuckU first make a free GitHub account. Then look for the little "Sign in" link at the bottom of the menu/left panel. Once you are signed in, contact Tom or create an issue in this repo to get editor permission. You'll then start seeing the pencil edit icon (✎) around the site and links to add a place, club or pool on each place page.
+To sign in to PuckU first make a free GitHub account. Then look for the little "Sign in" link at the bottom of the menu/left panel. Once you are signed in, contact Tom or create an issue in this repo to get editor permission. You'll then start seeing the pencil edit icon (✎) around the site and buttons to add a place, club or pool at the bottom of each place page.
 
 # Site structure
 
-The site is organized with a hierarchy of places. A place represents a region of the world such as a country, state, county, island or city. Each club and pool is listed in exactly one place. The "List all" view shows the hierarchy of all places, clubs and pools.
+The site stores places, clubs and pools. A place represents a region of the world such as a country, state, city or metro area. Each place, club and pool (except for the special place for the entire world) has exactly one parent place. These parent relationships form a tree hierarchy of places. The "List all" view shows the hierarchy of all places, with their clubs and pools.
 
-Each place, club and pool may have some markdown displayed with it. There is a preview of the markdown shown in the editor.
+Places, clubs and pools have a unique short names that are useful for editors. Each place is displayed at the path `/tourist/place/<short name>`. Clubs and pools are only appear at their parent place.
 
-When editing a place you need to add a polygon or box on the map representing a rough outline of the region. When editing a pool you need to add a point on the map showing the pool entrance.
+Each place, club and pool may have some markdown displayed with it, see <https://www.markdownguide.org/basic-syntax/> for help. There is a preview of the markdown shown in the editor which you access by clicking the pencil edit icon (✎) that appears when signed in. The markdown for clubs can link to pools using a link with the form `[<pool name>](/tourist/page/<pool short name>)`.
+
+When editing a **place** you need to add a **polygon** or box on the map representing a rough outline of the region. When editing a **pool** you need to add a **point** on the map showing the pool entrance. Clubs do not have any geometry.
 
 # What to do?
 
