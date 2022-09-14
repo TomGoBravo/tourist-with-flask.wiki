@@ -14,8 +14,18 @@ Each place, club and pool may have some markdown displayed with it, see <https:/
 
 When editing a **place** you need to add a **polygon** or box on the map representing a rough outline of the region. When editing a **pool** you need to add a **point** on the map showing the pool entrance. Clubs do not have any geometry.
 
-# What to do?
+# How to add a club
 
-Check out the issue list in this GitHub repo to look for field report you can add to the site. Browse through the "List all" view for places that you can update. Reach out to contacts asking them for updates.
+First find, creating if needed, the place representing the home region. Don't bother making a place for if there will be one club in it, instead put it in the next highest place in the hierarchy. For example, a club can be in the country/state/canton/province with a few other clubs instead of each in a page per town.
+
+Next add each pool used by the club in that place. Finally add the club with a reference to the pools. The "Show Help" button when editing a club has hints but is not available in the interface used to add a club.
+
+# As an editor, how can I help?
+
+Check out the issue list in this GitHub repo to look for field reports you can incorporate into the site, then close the issue.
+
+Browse through the "List all" view for places that you can update. Reach out to contacts asking them for updates.
+
+Look at [the list of comments ](https://pucku.org/tourist/comments) for updates to incorporate into the site.
 
 Thank you for helping to keep this site updated and valuable to the hockey community.
