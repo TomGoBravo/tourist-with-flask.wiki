@@ -10,7 +10,7 @@ The site stores places, clubs and pools. A place represents a region of the worl
 
 Places, clubs and pools have a unique short names that are useful for editors. Each place is displayed at the path `/tourist/place/<short name>`. Clubs and pools are only appear at their parent place.
 
-Each place, club and pool may have some markdown displayed with it, see <https://www.markdownguide.org/basic-syntax/> for help. There is a preview of the markdown shown in the editor which you access by clicking the pencil edit icon (✎) that appears when signed in. The markdown for clubs can link to pools using a link with the form `[<pool name>](/tourist/page/<pool short name>)`.
+Each place, club and pool may have some markdown displayed with it, see <https://www.markdownguide.org/basic-syntax/> for help. There is a preview of the markdown shown in the editor which you access by clicking the pencil edit icon (✎) that appears when signed in. The markdown for clubs can link to pools using a link with the form `[[<pool short name>]]`.
 
 When editing a **place** you need to add a **polygon** or box on the map representing a rough outline of the region. When editing a **pool** you need to add a **point** on the map showing the pool entrance. Clubs do not have any geometry.
 
